@@ -1,4 +1,5 @@
 # Handwritten Digit Classification using CNN
+
 A CPGE academic project (TIPE) exploring Convolutional Neural Networks (CNNs) through handwritten digit classification using the MNIST dataset.
 
 ## Context
@@ -18,3 +19,26 @@ How do successive cycles of backpropagation and weight adjustment enable a neura
 - Study gradient descent optimization and the backpropagation algorithm to understand how neural networks adjust their parameters during training.
 - Implement a Convolutional Neural Network (CNN) for image classification.
 - Observe and analyze how the model's error evolves throughout successive training epochs.
+
+## Technologies Used
+
+* Python
+* TensorFlow / Keras
+* NumPy
+* Matplotlib
+* Jupyter Notebook
+* MNIST dataset
+
+## Environment setup
+
+From the repository's root directory, create the Conda environment:
+
+```sh
+conda env create -f environment.yml
+```
+
+Activate the environment:
+
+```sh
+conda activate dl
+```
