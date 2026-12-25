@@ -8,3 +8,13 @@ This project was carried out as part of the *Travail d'Initiative Personnelle En
 The work was developed around the national TIPE theme : **Cycles et Boucles**.
 
 The project involved theoretical research, practical implementation, experimentation, and was concluded with an oral presentation before an examination jury.
+
+## Research Question
+
+How do successive cycles of backpropagation and weight adjustment enable a neural network to progressively minimize prediction error and improve its classification performance?
+
+## Objectives
+
+- Study gradient descent optimization and the backpropagation algorithm to understand how neural networks adjust their parameters during training.
+- Implement a Convolutional Neural Network (CNN) for image classification.
+- Observe and analyze how the model's error evolves throughout successive training epochs.
